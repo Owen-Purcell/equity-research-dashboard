@@ -9,11 +9,11 @@ table, and a weighted BUY / HOLD / SELL verdict.
 > purposes only. Data comes from Yahoo Finance via the free `yfinance`
 > library, which is unofficial, can be delayed 15-20 minutes, and can break
 > without notice if Yahoo changes their site. Sector benchmark multiples and
-> DCF assumptions are simplified heuristics, not analyst-grade estimates.
-> **Do not make investment decisions based solely on this tool.**
+> DCF assumptions are simplified shortcuts/metrics, not analyst-grade estimates.
 
 ## Setup
 
+Link: https://equity-research-dashboard-obpurcell.streamlit.app/ 
 Requires Python 3.9+ (tested on 3.9.6; 3.10+ recommended if available).
 
 ```bash
